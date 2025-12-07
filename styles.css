@@ -1,0 +1,100 @@
+/* تنظیمات عمومی صفحه */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8; /* خاکستری روشن ملایم */
+    color: #333333; /* متن اصلی تیره و خوانا */
+}
+/* هدر سایت */
+header {
+    background-color: #003366; /* آبی تیره رسمی */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* منو و لینک‌ها */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffcc00; /* طلایی برای لینک‌ها */
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* بخش محتوای اصلی */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* باکس‌ها */
+.box {
+    background-color: #ffffff; /* سفید برای جداسازی محتوا */
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s; /* کمی افکت حرکت */
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+/* عکس پروفایل */
+.box img {
+    width: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+/* عناوین داخل باکس‌ها */
+.box h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* متن داخل باکس‌ها */
+.box p {
+    text-align: center;
+    color: #555555;
+    line-height: 1.6;
+}
+
+/* دکمه‌ها (اگر اضافه کنی) */
+button {
+    background-color: #003366;
+    color: goldenrod;
+    padding: 10px 25px;
+    border:hsl(from green h s l)
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #0055a5;
+}
+
+/* فوتر (اگر اضافه کنی) */
+footer {
+    background-color: #002244;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 30px;
+}
